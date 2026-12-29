@@ -50,7 +50,7 @@
   "devDependencies": {
     "@types/node": "^20.0.0",
     "@voxpelli/eslint-config": "^23.0.0",
-    "@voxpelli/tsconfig": "^16.1.0",
+    "@voxpelli/tsconfig": "^17.0.0",
     "c8": "^11.0.0",
     "eslint": "^9.39.2",
     "husky": "^9.1.7",
@@ -58,7 +58,7 @@
     "knip": "^5.80.0",
     "npm-run-all2": "^8.0.0",
     "type-coverage": "^2.29.7",
-    "typescript": "~5.8.0"
+    "typescript": "~7.1.2"
   },
   "dependencies": {
     "@pretty-ts-errors/formatter": "^0.1.7",
