@@ -63,7 +63,7 @@
   "dependencies": {
     "@pretty-ts-errors/formatter": "^0.1.7",
     "markdown-or-chalk": "^0.2.3",
-    "peowly": "^1.3.2",
+    "peowly": "^2.0.0",
     "pony-cause": "^2.1.11"
   }
 }
