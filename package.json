@@ -48,17 +48,17 @@
     "test": "run-s check test:*"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
+    "@types/node": "^20.19.43",
     "@voxpelli/eslint-config": "^23.0.0",
-    "@voxpelli/tsconfig": "^16.1.0",
+    "@voxpelli/tsconfig": "^16.2.1",
     "c8": "^11.0.0",
     "eslint": "^9.39.2",
     "husky": "^9.1.7",
     "installed-check": "^10.0.0",
     "knip": "^5.80.0",
     "npm-run-all2": "^8.0.0",
-    "type-coverage": "^2.29.7",
-    "typescript": "~5.8.0"
+    "type-coverage": "^2.32.0",
+    "typescript": "~5.9.3"
   },
   "dependencies": {
     "@pretty-ts-errors/formatter": "^0.1.7",
